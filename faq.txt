@@ -1,0 +1,14 @@
+Q: What are your opening hours?
+A: We're open Monday to Saturday, 8 AM to 8 PM, and Sunday 9 AM to 5 PM.
+
+Q: Do you offer delivery?
+A: Yes, we deliver within a 5km radius through our app and via Uber Eats.
+
+Q: Do you have Wi-Fi?
+A: Yes, free Wi-Fi is available for all customers. Ask staff for the password.
+
+Q: What's your best-selling item?
+A: Our caramel latte and blueberry muffins are customer favorites.
+
+Q: Are you open on public holidays?
+A: We're closed on major public holidays. Check our Facebook page for updates.
